@@ -1,0 +1,5 @@
+#Grimorio Atralis 
+hechizos = {}
+
+reservas = {}
+
